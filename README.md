@@ -1,5 +1,7 @@
 <h1>ShadowsocksR project backup</h1>
 
+查阅历史版本时，可分别查看 [Android 记录](android-history)、[Windows 记录](win-history)和[修订记录](Revision)。引用某次变更时，请保留平台、版本和提交日期。以下链接属于历史资料，本仓库没有为外部下载提供新的验证结果。
+
 #### 备份组织
 
  http://github.com/shadowsocksr-rm
